@@ -10,6 +10,7 @@
     <link rel="apple-touch-icon" href="icon.png?v=3">
     <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="producto.css">
 </head>
 
 
@@ -120,9 +121,12 @@
                             <span class="price-detal">Cotizar <small>según medida</small></span>
                             <span class="price-wholesale">Descuento <small>por mayor</small></span>
                         </div>
+                        <div class="card-actions">
+                        <a href="#bases-rectangulares" class="btn btn-ver-mas product-btn">Ver más</a>
                         <a href="https://wa.me/573013609709?text=Hola%21%20Me%20interesan%20las%20Bases%20Rectangulares%20para%20Reposter%C3%ADa%20con%20mi%20logo" target="_blank" class="btn btn-whatsapp product-btn">
                             Pedir por WhatsApp
                         </a>
+                        </div>
                     </div>
                 </div>
 
@@ -848,6 +852,60 @@
 
 <!------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------>
 
+<!-- Página de detalle: Bases Rectangulares para Repostería -->
+        <div id="detalle-bases-rectangulares" class="tab-content">
+            <a href="#" id="detalleVolver" class="detalle-volver">❮ Volver al catálogo</a>
+
+            <div class="detalle">
+                <img src="bases_rectangulares_reposteria.jpeg" alt="Bases Rectangulares para Repostería" class="detalle-foto" onerror="this.onerror=null; this.src='icon.png'">
+
+                <div>
+                    <h2 class="detalle-titulo">Bases Rectangulares para Repostería</h2>
+
+                    <div class="detalle-precio-fila">
+                        <span class="detalle-precio" id="detallePrecio" aria-live="polite">Precio por confirmar</span>
+                        <span class="price-wholesale">Descuento <small>por mayor</small></span>
+                    </div>
+
+                    <!-- TAMAÑOS DE EJEMPLO, por confirmar.
+                         Para cambiar un tamaño: edita value="..." y el texto del <span>.
+                         Para poner un precio: escríbelo en data-precio, por ejemplo data-precio="$0.000" -->
+                    <fieldset class="detalle-tamanos">
+                        <legend class="detalle-etiqueta">Tamaño</legend>
+                        <div class="detalle-opciones">
+                            <label class="detalle-opcion"><input type="radio" name="tamano" value="15 x 10 cm" data-precio="" checked><span>15 x 10 cm</span></label>
+                            <label class="detalle-opcion"><input type="radio" name="tamano" value="20 x 15 cm" data-precio=""><span>20 x 15 cm</span></label>
+                            <label class="detalle-opcion"><input type="radio" name="tamano" value="30 x 20 cm" data-precio=""><span>30 x 20 cm</span></label>
+                        </div>
+                    </fieldset>
+
+                    <label class="detalle-etiqueta" for="detalleCantidad">Cantidad</label>
+                    <div class="detalle-cantidad">
+                        <button type="button" id="detalleMenos" aria-label="Quitar una unidad">−</button>
+                        <input type="number" id="detalleCantidad" value="1" min="1" inputmode="numeric" autocomplete="off">
+                        <button type="button" id="detalleMas" aria-label="Agregar una unidad">+</button>
+                    </div>
+
+                    <a href="https://wa.me/573013609709?text=Hola%2C%20buenas%21%20Me%20interesan%20las%20bases%20rectangulares%20de%2015%20x%2010%20cm%2C%20ser%C3%ADa%201%20unidad.%20%C2%BFMe%20confirman%20el%20precio%3F" id="detallePedir" target="_blank" class="btn btn-whatsapp detalle-pedir">
+                        Pedir por WhatsApp
+                    </a>
+
+                    <p class="detalle-nota">
+                        <strong>¿Necesitas otra medida?</strong> También las hacemos a tu medida.
+                        <a href="https://wa.me/573013609709?text=Hola%2C%20buenas%21%20Vi%20las%20bases%20rectangulares%20en%20la%20p%C3%A1gina%20y%20necesito%20una%20medida%20diferente.%20%C2%BFMe%20ayudan%20con%20el%20precio%3F" target="_blank">Cotízala por WhatsApp</a>
+                    </p>
+
+                    <p class="detalle-texto">Bases para presentar tus postres y tortas con el logo de tu marca.</p>
+                    <ul class="detalle-lista">
+                        <li>Esquinas redondeadas</li>
+                        <li>Grabado de logo personalizado</li>
+                        <li>Resistentes a la humedad</li>
+                        <li>Se fabrican bajo pedido: agenda con 5 días de anticipación</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+
 <!-- Pestaña Contacto ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------->
         <div id="contacto" class="tab-content">
             <div class="contact-container">
@@ -876,5 +934,6 @@
     </main>
 
     <script src="script.js"></script>
+    <script src="producto.js"></script>
 </body>
 </html>
